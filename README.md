@@ -33,7 +33,3 @@ cargo build
 cargo test
 just doc   # cargo doc --open
 ```
-
-## License
-
-GPLv3, see [LICENSE](./LICENSE).
